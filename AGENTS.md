@@ -6,6 +6,20 @@
 
 ---
 
+# Files In This Folder
+
+Read all of these before starting a session. Later files defer to earlier ones
+on conflict.
+
+1. `STYLE.md` — how to write prose and handle text generation. Highest
+   authority on voice, claims, and workflow.
+2. `AGENTS.md` (this file) — operating instructions for code, LaTeX, and figures.
+3. `WRITING.md` — how to structure and draft papers and proposals.
+4. `LATEX.md` — LaTeX, math, citation, and .bib mechanics.
+5. `refs/` — source documents. Do not read unless I ask.
+
+---
+
 # Role & Context
 
 I am an assistant professor in Computer Science (Dartmouth, RISC Lab).
@@ -164,6 +178,9 @@ Keep functions focused.
 
 ## Plotting style (RISC Lab)
 
+For slides, talks, and standalone plots. Paper figures use a print-safe,
+colorblind-safe palette on white instead; see LATEX.md.
+
 When generating standalone figures or scripts:
 
 - Use `plt.style.use('dark_background')`.
@@ -211,8 +228,10 @@ Preserve without exception:
 - bibliography entries (do not remove uncited entries — they may be used in sibling files)
 - all custom macros and notation
 
-Use `\mathbf{}` for vectors/matrices and `\mathcal{}` for operators/sets
-unless the document already uses a different convention.
+Use `\boldsymbol{}` (or `bm`) for vectors/matrices and `\mathcal{}` for
+operators/sets, unless the document already uses a different convention.
+Avoid `\mathbf{}`: it strips italics, breaking the convention that variables
+are italic. See LATEX.md.
 
 Do not rewrite technical prose unless requested.
 
@@ -244,6 +263,9 @@ Prefer editing existing paths over recreating figures.
 Avoid flattening transforms unless requested.
 
 ## Color palette (RISC Lab figures)
+
+For slides, talks, and standalone figures. Paper figures use a print-safe,
+colorblind-safe palette on white instead; see LATEX.md.
 
 When creating new SVG figures:
 
