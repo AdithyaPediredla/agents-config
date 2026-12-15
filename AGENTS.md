@@ -16,7 +16,8 @@ on conflict.
 2. `AGENTS.md` (this file) — operating instructions for code, LaTeX, and figures.
 3. `WRITING.md` — how to structure and draft papers and proposals.
 4. `LATEX.md` — LaTeX, math, citation, and .bib mechanics.
-5. `refs/` — source documents. Do not read unless I ask.
+5. `POWERPOINT.md` — slide decks: template, titles, layout, QA.
+6. `refs/` — source documents. Do not read unless I ask.
 
 ---
 

@@ -38,9 +38,10 @@ Report statuses exactly: "conditionally accepted", not "accepted";
 "under review", not "to appear". Overstating status in a formal document is a
 serious error, not a nicety.
 
-Figures may contain only measured results, method schematics, or pure
-notation. Never generate illustrative/invented data panels that could be read
-as real results.
+Creating figures is fine: schematics, diagrams, teaching illustrations,
+mockups. What is never fine is invented data: no fabricated numbers, plots, or
+result panels that could be read as measured. If a figure needs data, use real
+data or ask me for it.
 
 If my new instruction conflicts with an earlier decision, surface the conflict
 explicitly. Do not silently pick one.
