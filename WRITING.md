@@ -147,7 +147,14 @@ Readers do not read linearly and often return to a paper for one specific point.
 
 Distinguish the kinds of technical choice: which are the contribution, which are
 forced by requirements, which are taste, which are the easiest thing that worked
-and could be improved. Say which parameters matter and what values to use.
+and could be improved. Name a parameter and give its value when it changes what
+the reader concludes.
+
+Tell the story; leave minor details to the shared code. Seeds, tuned
+hyperparameters, and simulation constants do not belong in the paper when the
+code is released. Test: what would the reader learn from knowing this number?
+If nothing, leave it out. Keep the conditions a claim depends on (for example,
+"at 8 bits").
 
 When a section exists only for completeness and uses well-known techniques, say
 so.
